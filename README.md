@@ -7,7 +7,7 @@ Wedding invitation website for Chhaya and Jaydip, 27 and 28 January 2027, Jalara
 
 Bells hang along the top by default. Add `?top=lamps`, `?top=lights` or `?top=none` to either link to try another decoration.
 
-Visitor counts: https://jbvadher.github.io/chhaya-weds-jaydip/count opens the Umami dashboard (sign-in needed). The browser that opens it stops being counted, so your own visits don't add up. The counting code runs only on the live site.
+Visitor counts: https://jbvadher.github.io/chhaya-weds-jaydip/count opens the Umami dashboard (sign-in needed). The browser that opens it stops being counted, so your own visits don't add up. The counting code runs only on the live site. Taps on "Give your blessings" appear under Events as "Blessings (every tap)" and "Blessings (people)" (the first tap from each phone).
 
 GitHub Pages publishes the site from the `gh-pages` branch. To update the live site, push to both branches: `git push origin main main:gh-pages`.
 
