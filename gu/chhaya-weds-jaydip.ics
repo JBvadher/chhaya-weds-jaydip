@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Chhaya weds Jaydip//Wedding//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:chhaya-weds-jaydip-day1@wedding
+DTSTAMP:20261209T090000Z
+DTSTART:20270127T023000Z
+DTEND:20270127T180000Z
+SUMMARY:છાયા & જયદીપના શુભ લગ્ન (દિવસ 1)
+DESCRIPTION:સવારે 8:00 ગણેશ સ્થાપના\nસવારે 8:30 લગ્ન લેખન\nસવારે 10:35 મંડ
+ પ મુહૂર્ત\nસવારે 11:00 થી બપોરે 1:00 ગ્રહ શાંતિ\nસવારે 11:00 ભોજન\nસાંજે 4
+ :00 પીઠી\nસાંજે 7:30 રાત્રિ ભોજન\nરાત્રે 8:30 રાસ ગરબા અને સંગીત
+LOCATION:જલારામ મંદિર પાર્ટી પ્લોટ\, રાધનપુર રોડ\, હારીજ\, ગુજરાત
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:છાયા & જયદીપના શુભ લગ્ન આવતીકાલે
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chhaya-weds-jaydip-day2@wedding
+DTSTAMP:20261209T090000Z
+DTSTART:20270128T013000Z
+DTEND:20270128T113000Z
+SUMMARY:છાયા & જયદીપના શુભ લગ્ન (દિવસ 2)
+DESCRIPTION:સવારે 7:00 જાન આગમન\nસવારે 7:00 નાસ્તો\nસવારે 11:00 ભોજન\nબપોર
+ ે 12:35 હસ્ત મેળાપ\nસાંજે 4:30 કન્યા વિદાય
+LOCATION:જલારામ મંદિર પાર્ટી પ્લોટ\, રાધનપુર રોડ\, હારીજ\, ગુજરાત
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:છાયા & જયદીપના શુભ લગ્ન આવતીકાલે
+END:VALARM
+END:VEVENT
+END:VCALENDAR
