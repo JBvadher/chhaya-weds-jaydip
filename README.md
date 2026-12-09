@@ -9,6 +9,8 @@ Bells hang along the top by default. Add `?top=lamps`, `?top=lights` or `?top=no
 
 Visitor counts: https://jbvadher.github.io/chhaya-weds-jaydip/count opens the Umami dashboard (sign-in needed). The browser that opens it stops being counted, so your own visits don't add up. The counting code runs only on the live site. Taps on "Give your blessings" appear under Events as "Blessings (every tap)" and "Blessings (people)" (the first tap from each phone).
 
+The total number of blessings also shows under the button for everyone. It is kept in a free public counter, Abacus (`chhaya-weds-jaydip/blessings` at abacus.jasoncameron.dev). Taps are sent only from the live site; if the counter can't be reached, the line hides.
+
 GitHub Pages publishes the site from the `gh-pages` branch. To update the live site, push to both branches: `git push origin main main:gh-pages`.
 
 | File | What it is |
