@@ -13,3 +13,4 @@ GitHub Pages publishes the site from the `gh-pages` branch. To update the live s
 | `og-image.jpg` | Preview image shown when the link is shared on WhatsApp |
 | `chhaya-weds-jaydip.ics` | Calendar file with both wedding days |
 | `apple-touch-icon.png` | Icon used when the site is saved to a phone's home screen |
+| `jc.webp` | JC monogram used in the closing section |
