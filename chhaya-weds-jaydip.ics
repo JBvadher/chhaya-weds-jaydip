@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Chhaya weds Jaydip//Wedding//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:chhaya-weds-jaydip-day1@wedding
+DTSTAMP:20261209T090000Z
+DTSTART:20270127T023000Z
+DTEND:20270127T180000Z
+SUMMARY:Chhaya weds Jaydip (day 1)
+DESCRIPTION:8:00 AM Ganesh Sthapana\n8:30 AM Lagna Lekhan\n10:35 AM Mandap
+  Muhurat\n11:00 AM – 1:00 PM Grah Shanti\n11:00 AM Lunch\n4:00 PM Haldi\n7
+ :30 PM Dinner\n8:30 PM Raas Garba and Sangeet
+LOCATION:Jalaram Mandir Party Plot\, Radhanpur Road\, Harij\, Gujarat
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Chhaya weds Jaydip tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chhaya-weds-jaydip-day2@wedding
+DTSTAMP:20261209T090000Z
+DTSTART:20270128T013000Z
+DTEND:20270128T113000Z
+SUMMARY:Chhaya weds Jaydip (day 2)
+DESCRIPTION:7:00 AM Jaan Aagman\n7:00 AM Breakfast\n11:00 AM Lunch\n12:35 
+ PM Hast Melap\n4:30 PM Kanya Vidaay
+LOCATION:Jalaram Mandir Party Plot\, Radhanpur Road\, Harij\, Gujarat
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Chhaya weds Jaydip tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
