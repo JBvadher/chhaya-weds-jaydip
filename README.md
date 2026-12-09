@@ -5,7 +5,9 @@ Wedding invitation website for Chhaya and Jaydip, 27 and 28 January 2027, Jalara
 - English: https://jbvadher.github.io/chhaya-weds-jaydip/
 - Gujarati: https://jbvadher.github.io/chhaya-weds-jaydip/gu/
 
-Add `?top=bells`, `?top=lamps` or `?top=lights` to either link to try a decoration along the top of the page.
+Bells hang along the top by default. Add `?top=lamps`, `?top=lights` or `?top=none` to either link to try another decoration.
+
+Visitor counts: https://jbvadher.github.io/chhaya-weds-jaydip/count opens the Umami dashboard (sign-in needed). The browser that opens it stops being counted, so your own visits don't add up. The counting code runs only on the live site.
 
 GitHub Pages publishes the site from the `gh-pages` branch. To update the live site, push to both branches: `git push origin main main:gh-pages`.
 
@@ -17,3 +19,4 @@ GitHub Pages publishes the site from the `gh-pages` branch. To update the live s
 | `og-image.jpg`, `gu/og-image.jpg` | Preview images shown when a link is shared on WhatsApp |
 | `chhaya-weds-jaydip.ics`, `gu/chhaya-weds-jaydip.ics` | Calendar files with both wedding days |
 | `apple-touch-icon.png` | JC monogram icon used when the site is saved to a phone's home screen |
+| `count/index.html` | Opens the visitor counts on Umami |
