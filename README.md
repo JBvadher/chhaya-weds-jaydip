@@ -13,7 +13,7 @@ Both versions are built from the same source, so a design or wording change made
 
 - Day 2 starts with Jaan Prasthan ("The groom's jaan sets off with music") instead of Jaan Aagman
 - Breakfast on day 2 is at 7:30 AM instead of 7:00 AM
-- The bride's family name is spelt Shindhav (Gujarati: શિંધવ) instead of Sendhav
+- The bride's family name is spelt Sindhav (Gujarati: સિંધવ) instead of Sendhav
 - The couple cards show hometowns: Chhaya, Tuvad, now living in Surat; Jaydip, Bhupgadh, now living in Anand
 
 Each version has its own share link and calendar files. Visitor counts in Umami list the two versions as separate pages. The blessing total under the button is shared: it counts blessings from both.

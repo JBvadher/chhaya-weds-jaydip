@@ -17,8 +17,8 @@ GROOM_EN = [
     ('<link rel="apple-touch-icon" href="apple-touch-icon.png">', '<link rel="apple-touch-icon" href="../apple-touch-icon.png">', 1),
     ('<audio id="song" src="song.mp3"', '<audio id="song" src="../song.mp3"', 1),
     ("const OPEN_KEY = 'cjOpen',", "const OPEN_KEY = 'cjOpenGroom',", 1),
-    # the surname is spelt Shindhav
-    ('Sendhav', 'Shindhav', 3),
+    # the surname is spelt Sindhav
+    ('Sendhav', 'Sindhav', 3),
     # day 2: the jaan sets off from the groom's side
     ("""n: 'Jaan Aagman', d: "The groom's jaan arrives with music.",""",
      """n: 'Jaan Prasthan', d: "The groom's jaan sets off with music.",""", 1),
@@ -26,8 +26,8 @@ GROOM_EN = [
     ("{ at: '07:00', till: '09:30', t: '7:00 AM', n: 'Breakfast',",
      "{ at: '07:30', till: '09:30', t: '7:30 AM', n: 'Breakfast',", 1),
     # hometowns, on the couple cards
-    ('<p class="kin"><span>Sister of</span>Dr.&nbsp;Gaurav Manubhai Shindhav</p>',
-     '<p class="kin"><span>Sister of</span>Dr.&nbsp;Gaurav Manubhai Shindhav</p>\n'
+    ('<p class="kin"><span>Sister of</span>Dr.&nbsp;Gaurav Manubhai Sindhav</p>',
+     '<p class="kin"><span>Sister of</span>Dr.&nbsp;Gaurav Manubhai Sindhav</p>\n'
      '          <p class="kin"><span>Hometown</span>Tuvad, now living in Surat</p>', 1),
     ('<p class="kin"><span>Brother of</span>Dr.&nbsp;Jinal Nikhil Lalvani</p>',
      '<p class="kin"><span>Brother of</span>Dr.&nbsp;Jinal Nikhil Lalvani</p>\n'
@@ -40,13 +40,13 @@ GROOM_GU = [
     ('<link rel="apple-touch-icon" href="../apple-touch-icon.png">', '<link rel="apple-touch-icon" href="../../apple-touch-icon.png">', 1),
     ('<audio id="song" src="../song.mp3"', '<audio id="song" src="../../song.mp3"', 1),
     ("const OPEN_KEY = 'cjOpenGu',", "const OPEN_KEY = 'cjOpenGroomGu',", 1),
-    ('સેંધવ', 'શિંધવ', 3),
+    ('સેંધવ', 'સિંધવ', 3),
     ("n: 'જાન આગમન', d: 'વાજતે ગાજતે વરરાજાની જાનનું આગમન.',",
      "n: 'જાન પ્રસ્થાન', d: 'વાજતે ગાજતે વરરાજાની જાનનું પ્રસ્થાન.',", 1),
     ("{ at: '07:00', till: '09:30', t: 'સવારે 7:00', n: 'નાસ્તો',",
      "{ at: '07:30', till: '09:30', t: 'સવારે 7:30', n: 'નાસ્તો',", 1),
-    ('ભાઈ</span>ડૉ.&nbsp;ગૌરવ મનુભાઈ શિંધવ</p>',
-     'ભાઈ</span>ડૉ.&nbsp;ગૌરવ મનુભાઈ શિંધવ</p>\n'
+    ('ભાઈ</span>ડૉ.&nbsp;ગૌરવ મનુભાઈ સિંધવ</p>',
+     'ભાઈ</span>ડૉ.&nbsp;ગૌરવ મનુભાઈ સિંધવ</p>\n'
      '          <p class="kin"><span>મૂળ વતન</span>તુવડ, હાલ સુરત</p>', 1),
     ('બહેન</span>ડૉ.&nbsp;જીનલ નિખિલ લાલવાણી</p>',
      'બહેન</span>ડૉ.&nbsp;જીનલ નિખિલ લાલવાણી</p>\n'
